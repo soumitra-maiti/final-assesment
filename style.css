@@ -1,0 +1,450 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --main-white: #FFFFFF;
+    --primary-white: #F3F3F3;
+    --secondary-white: #EDEDED;
+    --heading-color: #121212;
+    --theme-main: #3F543E;
+    --primary-dark: #000000;
+    --secondary-dark: #303030;
+}
+@font-face {
+    font-family: "Chillax";
+    src: url("fonts/chillax/Chillax-Regular.otf") format(opentype);
+}
+body{
+    font-family: "chillax";
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+ul li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+figure{
+    display: block;
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+.container{
+    max-width: 1490px;
+    margin: 0 auto;
+    padding: 0 15px;
+    width: 100%;
+}
+h1{
+    font-family: "Chillax";
+    font-size: 70px ;
+    line-height: 1;
+    text-transform: capitalize;
+    font-weight: 600;
+    color: var(--main-white);
+}
+h2{
+    font-family: "Chillax";
+    font-size: 55px ;
+    text-transform: capitalize;
+    font-weight: 600;
+    color: var(--heading-color);
+}
+/* h3{
+    font-family: "Chillax";
+    font-size: 55px ;
+    text-transform: capitalize;
+    font-weight: 600;
+    color: var(--heading-color);
+} */
+/* header */
+
+.header{
+    padding: 12px 0;
+}
+.brand a{
+    max-width: 74px;
+    display: block;
+}
+.navbar-item{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.nav-item{
+    display: flex;
+}
+.nav-item li{
+    padding: 0 20px;
+} 
+.nav-item li a{
+    font-family: "Chillax";
+    font-size: 16px ;
+    font-weight: 400;
+    line-height: 1.5;
+    text-transform: capitalize;
+    color: var(--heading-color);
+    transition: 0.5s ease all;
+}
+.nav-item li a:hover{
+    color: var(--theme-main);
+}
+.header-btn{
+    margin-left: 11px;
+}
+.cmn-btn-header{
+    display: inline-block;
+    background: var(--theme-main);
+    color: var(--main-white);
+    padding: 25px 40px;
+    border-radius: 31px;
+    transition: 0.5s ease all;
+    font-family: "chillax";
+}
+.cmn-btn-header:hover{
+    background: var(--heading-color);
+    color: var(--main-white);
+}
+.login-btn{
+    margin-left: 12px;
+}
+.cmn-btn-login{
+    display: inline-block;
+    border: 1px solid var(--theme-main);
+    color: var(--theme-main);
+    padding: 18px 32px;
+    border-radius: 31px;
+    transition: 0.5s ease all;
+    font-family: "chillax";
+}
+.cmn-btn-login:hover{
+    background: var(--heading-color);
+    color: var(--theme-main);
+}
+
+/* section banner */
+
+.banner{
+    background: url(image/bannerimg.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 810px;
+    padding: 271px 0 262px 0;
+}
+.banner-titel{
+    font-family: "Chillax";
+    font-size: 16px ;
+    color: var(--main-white);
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+.banner-para{
+    font-family: "Chillax";
+    font-size: 16px ;
+    line-height: 1.5;
+    color: var(--main-white);
+    max-width: 589px;
+    margin-top: 25px;
+    margin-bottom: 28px;
+}
+.cmn-btn-banner{
+    display: inline-block;
+    background: var(--main-white);
+    color: var(--theme-main);
+    padding: 25px 40px;
+    border-radius: 31px;
+    font-family: "chillax";
+    font-size: 16px;
+    transition: 0.5s ease all;
+}
+.cmn-btn-banner:hover{
+    background: var(--heading-color);
+    color: var(--main-white);
+}
+
+/* section about */
+
+.about{
+    padding: 100px 0 100px 0;
+}
+.second-img{
+    max-width: 284px;
+    min-height: 520px;
+}
+.second-img figure img{
+    max-width: 100%;
+    min-height: 520px;
+}
+.about-title{
+    font-family: "Chillax";
+    font-size: 16px ;
+    color: var(--theme-main);
+    text-transform: uppercase;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.about-first-para{
+    font-family: "Chillax";
+    font-size: 16px ;
+    line-height: 1.5;
+    color: var(--heading-color);
+    max-width: 521px;
+    margin-top: 26px;
+    margin-bottom: 21px;
+}
+.about-last-para{
+    font-family: "Chillax";
+    font-size: 16px ;
+    line-height: 1.5;
+    color: var(--heading-color);
+    max-width: 563px;
+    margin-bottom: 36px;
+}
+.cmn-btn-about{
+    display: inline-block;
+    background: var(--theme-main);
+    color: var(--main-white);
+    padding: 25px 36px;
+    border-radius: 31px;
+    transition: 0.5s ease all;
+    font-family: "chillax";
+    font-size: 16px;
+}
+.cmn-btn-about:hover{
+    background: var(--heading-color);
+    color: var(--main-white);
+}
+
+/* section service */
+
+.service{
+    padding: 100px 0 100px 0;
+}
+.service-upper{
+    margin-bottom: 20px;
+}
+.service-title{
+    font-family: "Chillax";
+    font-size: 16px ;
+    color: var(--theme-main);
+    text-transform: uppercase;
+}
+.right-said{
+    font-family: "Chillax";
+    font-size: 16px ;
+    line-height: 1.5;
+    color: var(--heading-color);
+    max-width: 461px;
+}
+.service-card{
+    max-width: 468px;
+    min-height: 506px;
+    padding: 24px 25px;
+    background: var(--secondary-white);
+    border-radius: 20px;
+    box-shadow: 6px 6px 11px 7px #D7D7D7;
+}
+.new-card{
+    background: var(--theme-main);
+}
+.service-card-title{
+    font-family: "Chillax";
+    font-size: 20px ;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--heading-color);
+    margin-top: 17px;
+    margin-bottom: 22px;
+}
+.title-two{
+    color: var(--main-white);
+}
+.service-card-para{
+    font-family: "Chillax";
+    font-size: 20px ;
+    line-height: 1.5;
+    color: var(--heading-color);
+}
+.para-two{
+    color: var(--main-white);
+}
+.about-service{
+    text-align: center;
+    margin-top: 40px;
+}
+.cmn-btn-service{
+    display: inline-block;
+    background: var(--theme-main);
+    color: var(--main-white);
+    padding: 25px 36px;
+    border-radius: 31px;
+    transition: 0.5s ease all;
+    font-family: "chillax";
+    font-size: 16px;
+}
+.cmn-btn-service:hover{
+    background: var(--heading-color);
+    color: var(--main-white);
+}
+/* footer */
+
+/* .footer-overlay{
+    top: -140px;
+    left: 0;
+} */
+.footer-overlay-wrpr{
+    max-width: 1820px;
+    min-height: 280px;
+    background: var(--theme-main);
+    margin: 0 auto;
+    padding: 76px 185px 61px 177px;
+    margin-bottom: 85px;
+}
+.footer-left a{
+    font-family: "chillax";
+    color: var(--main-white);
+}
+.h4-title{
+    font-family: "chillax";
+    color: var(--main-white);
+    font-size: 55px;
+    line-height: 1;
+    text-transform: capitalize;
+    margin-top: 21px;
+}
+.footer-brand a{
+    max-width: 82px;
+    display: block;
+}
+.footer-para{
+    font-family: "chillax";
+    color: var(--main-white);
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 461px;
+    margin-bottom: 27px;
+}
+.cmn-btn-footer{
+    display: inline-block;
+    background: var(--main-white);
+    color: var(--theme-main);
+    padding: 25px 40px;
+    border-radius: 31px;
+    transition: 0.5s ease all;
+    font-family: "chillax";
+}
+.cmn-btn-footer:hover{
+    background: var(--heading-color);
+    color: var(--main-white);
+}
+.footer-brand-para{
+    font-family: "chillax";
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--heading-color);
+    margin-top: 24px;
+}
+
+.h5_title{
+    position: relative;
+    font-family: "chillax";
+    font-size: 20px;
+    line-height: 1.5;
+    text-transform: capitalize;
+    color: var(--heading-color);
+    margin-bottom: 52px;
+}
+.first-title::before{
+    position: absolute;
+    content: "";
+    background: var(--primary-dark);
+    width: 18%;
+    height: 1px;
+    bottom: -18px;
+}
+.second-title::before{
+    position: absolute;
+    content: "";
+    background: var(--primary-dark);
+    width: 18%;
+    height: 1px;
+    bottom: -18px;
+}
+.third-title::before{
+    position: absolute;
+    content: "";
+    background: var(--primary-dark);
+    width: 13%;
+    height: 1px;
+    bottom: -18px;
+}
+.footer-item{
+    padding-left: 0;
+}
+.footer-item li a{
+    font-family: "chillax";
+    font-size: 16px;
+    line-height: 1.68;
+    color: var(--heading-color);
+}
+.footer-item li a:hover{
+    color: var(--theme-main);
+}
+.socials {
+    display: flex;
+    padding-left: 0;
+}
+.socials li {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 10px;
+    cursor: pointer;
+    border: 1px solid var(--secondary-dark);
+    border-radius: 50px;
+    transition: all 0.5s ease-in;
+}
+.socials li:hover{
+    background-color: var(--theme-main);
+}
+.socials li a {
+    color: var(--theme-main);
+    text-align: center;
+    transition: all 0.5s ease-in;
+}
+.socials li:hover a {
+    transform: scale(1.5);
+    color: var(--main-white);
+}
+.copyright{
+    max-width: 1820px;
+    height: 48px;
+    background: var(--primary-white);
+    border-radius: 10px;
+    font-family: "chillax";
+    font-size: 16px;
+    line-height: 1.5;
+    text-transform: capitalize;
+    color: var(--heading-color);
+    margin-top: 74px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.copyright a{
+    color: var(--heading-color);
+}
+.copyright a:hover{
+    color: var(--theme-main);
+}
+
